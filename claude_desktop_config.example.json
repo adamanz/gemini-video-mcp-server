@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "gemini-video": {
+      "command": "python",
+      "args": ["/Users/adamanz/gemini-video-mcp-server/server.py"],
+      "env": {
+        "GEMINI_API_KEY": "YOUR_API_KEY_HERE"
+      }
+    }
+  }
+}
