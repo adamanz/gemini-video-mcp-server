@@ -286,7 +286,7 @@ async def analyze_video(
 
         print("Generating analysis...")
         response = client.models.generate_content(
-            model="gemini-2.5-flash",
+            model="gemini-3-flash-preview",
             contents=[video_file, prompt]
         )
 
@@ -400,7 +400,7 @@ async def analyze_video_segment(
             return {"error": "Video segment processing failed"}
 
         response = client.models.generate_content(
-            model="gemini-2.5-flash",
+            model="gemini-3-flash-preview",
             contents=[video_file, prompt]
         )
 
@@ -460,7 +460,7 @@ If the question cannot be answered based on the video content, explain why."""
             return {"error": "Video processing failed"}
 
         response = client.models.generate_content(
-            model="gemini-2.5-flash",
+            model="gemini-3-flash-preview",
             contents=[video_file, full_prompt]
         )
 
@@ -506,8 +506,9 @@ def get_server_info() -> dict:
     """Get information about this MCP server's capabilities."""
     return {
         "name": "Gemini Video Understanding",
-        "version": "1.0.0",
-        "description": "Analyze videos using Google's Gemini AI",
+        "version": "2.0.0",
+        "model": "gemini-3-flash-preview",
+        "description": "Analyze videos using Google's Gemini 3 Flash AI",
         "capabilities": [
             "Video summarization",
             "Detailed scene analysis",

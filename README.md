@@ -13,7 +13,7 @@ An MCP (Model Context Protocol) server that enables Claude Code, Cursor, and oth
 
 AI coding assistants like Claude Code and Cursor are incredibly powerful, but they can't natively understand video content. This MCP server bridges that gap by:
 
-- Using **Gemini's industry-leading video understanding** (up to 6 hours of video!)
+- Using **Gemini 3 Flash** - latest model with 1M context, 3x faster (up to 6 hours of video!)
 - Providing a **standardized MCP interface** that works with any MCP-compatible client
 - Offering **smart time estimation** so you know what you're getting into before processing
 - Supporting **segment analysis** for efficient processing of long videos
@@ -22,7 +22,7 @@ AI coding assistants like Claude Code and Cursor are incredibly powerful, but th
 
 | Feature | Description |
 |---------|-------------|
-| **Long Video Support** | Analyze videos up to 6 hours using Gemini 2.5's 2M token context |
+| **Long Video Support** | Analyze videos up to 6 hours using Gemini 3 Flash's 1M token context |
 | **Smart Estimation** | Get accurate time/cost estimates before processing |
 | **Segment Analysis** | Analyze specific time ranges for faster results |
 | **Multiple Modes** | Summary, detailed analysis, transcript, or timeline |
